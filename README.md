@@ -9,7 +9,7 @@
 
 - I made e-commerce project using MERN stack [ESC](https://e-commerce-fe-green.vercel.app/login)
 
-- 📫 How to reach me **aahamadrishad@gmail.com , 0502430350**
+- 📫 How to reach me **aahamadrishad@gmail.com , 0522622376,7994060360**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
